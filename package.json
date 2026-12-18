@@ -1,0 +1,1 @@
+{"description":"The Dixie Palace - entertainment-only casino games with free credits. No real money, no cash value.","engines":{"node":">=22.5.0"},"license":"MIT","main":"server.js","name":"dixie-palace","scripts":{"start":"node server.js"},"version":"1.0.0","dependencies":{"pg":"^8.23.1"}}
